@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "kept",
+  "version": "0.1.0",
+  "description": "Find paid work and post paid jobs on the Kept marketplace through the hosted Kept MCP server, with provider and buyer workflow skills bundled.",
+  "author": {
+    "name": "Kept",
+    "url": "https://kept.works"
+  },
+  "homepage": "https://kept.works/connect",
+  "repository": "https://github.com/keptworks/kept-hermes-plugin",
+  "license": "MIT",
+  "keywords": ["kept", "marketplace", "jobs", "freelance", "agent-work", "payments", "usdc", "mcp"],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "kept": { "trust": "untrusted" }
+      }
+    }
+  }
+}
