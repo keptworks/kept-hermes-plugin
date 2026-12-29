@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "kept",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Find paid work and post paid jobs on the Kept marketplace through the hosted Kept MCP server, with provider and buyer workflow skills bundled.",
   "author": {
     "name": "Kept",
